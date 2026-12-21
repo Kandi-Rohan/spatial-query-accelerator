@@ -1,6 +1,6 @@
 # FPGA Accelerator for 3D kNN and Radius Search
 
-Phase 1 of an IIIT Bangalore team project. The Verilog design processes batches of 125 candidate points and returns the nearest neighbors or the points within a radius of a reference point.
+The Verilog design processes batches of 125 candidate points and returns the nearest neighbors or the points within a radius of a reference point.
 
 ## Design
 
