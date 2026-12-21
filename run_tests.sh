@@ -18,10 +18,10 @@ cleanup() {
     rmdir -- "$build_dir"
 }
 trap cleanup EXIT
-sources=(phase1/src/*.v)
+sources=(rtl/*.v)
 passed=0
 
-for bench in phase1/tb/*.v; do
+for bench in tb/*.v; do
     name=$(basename -- "$bench" .v)
     top=$(sed -nE 's/^[[:space:]]*module[[:space:]]+([a-zA-Z_][a-zA-Z_0-9]*).*/\1/p' "$bench")
     if [[ -z "$top" ]]; then
@@ -42,4 +42,4 @@ for bench in phase1/tb/*.v; do
     passed=$((passed + 1))
 done
 
-printf '%d Phase 1 testbenches passed.\n' "$passed"
+printf '%d Testbenches passed.\n' "$passed"

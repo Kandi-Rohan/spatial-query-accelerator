@@ -12,6 +12,10 @@ The top module is `knn_accelerator_top`. It accepts signed 16-bit x, y, and z co
 
 The reported standalone Vivado implementation met timing at **100 MHz** on the Zynq UltraScale+ XCZU7EV. An eight-neighbor query takes **190 cycles (1.90 µs)** from `start` to `done` with candidates supplied every cycle and the output continuously ready.
 
+## Architecture
+
+![RTL architecture for the kNN and radius search accelerator](docs/architecture.png)
+
 ## Run the tests
 
 Install Icarus Verilog (`iverilog` and `vvp`), then run from a Bash shell such as Git Bash on Windows.
@@ -22,5 +26,5 @@ bash run_tests.sh
 
 The nine self-checking testbenches cover the individual RTL blocks and the end-to-end kNN and radius modes.
 
-- `phase1/src/` contains the synthesizable Verilog.
-- `phase1/tb/` contains the simulation testbenches.
+- `rtl/` contains the synthesizable Verilog.
+- `tb/` contains the simulation testbenches.
